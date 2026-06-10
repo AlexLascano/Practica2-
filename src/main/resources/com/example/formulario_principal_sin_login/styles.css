@@ -1,0 +1,21 @@
+.root-container { -fx-background-color: #f5f5f5; }
+
+.admin-header  { -fx-background-color: #2980b9; }
+.panel-title    { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: white; }
+.panel-subtitle { -fx-font-size: 12px; -fx-text-fill: rgba(255,255,255,0.8); }
+.panel-content  { -fx-background-color: white; }
+.welcome-text   { -fx-font-size: 14px; -fx-text-fill: #444; }
+
+.content-placeholder {
+    -fx-background-color: #eaf4fb; -fx-background-radius: 8;
+    -fx-border-color: #aed6f1; -fx-border-radius: 8; -fx-border-style: dashed;
+}
+.placeholder-text { -fx-font-size: 14px; -fx-text-fill: #7f8c8d; -fx-font-style: italic; }
+.placeholder-hint { -fx-font-size: 11px; -fx-text-fill: #aaa; }
+
+.btn-secondary {
+    -fx-background-color: #ecf0f1; -fx-text-fill: #555;
+    -fx-background-radius: 4; -fx-border-color: #bdc3c7;
+    -fx-border-radius: 4; -fx-cursor: hand;
+}
+.btn-secondary:hover { -fx-background-color: #dfe6e9; }
